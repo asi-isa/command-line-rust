@@ -5,9 +5,6 @@ use std::{fs, io};
 
 const EMPTY: &str = "./tests/inputs/empty.txt";
 const ONE: &str = "./tests/inputs/one.txt";
-const TWO: &str = "./tests/inputs/two.txt";
-const THREE: &str = "./tests/inputs/three.txt";
-const TWELVE: &str = "./tests/inputs/twelve.txt";
 
 #[test]
 fn dies_bad_bytes() {

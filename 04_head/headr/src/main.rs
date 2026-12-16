@@ -1,3 +1,10 @@
+use clap::Parser;
+
 fn main() {
-    println!("Hello, world!");
+    let config = headr::Config::parse();
+
+    if let Err(err) = headr::run(config) {
+        eprintln!("{err}");
+        std::process::exit(1);
+    }
 }
